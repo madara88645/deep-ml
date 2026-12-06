@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**15** solved · 13 problems · 0 labs · 2 math · 0 intuition
+**16** solved · 13 problems · 0 labs · 2 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Multivariate Calculus](https://www.deep-ml.com/math-problems/2) | medium | 2026-12-02 | [solution](math/0002-multivariate-calculus) |
 | [Schur Complements and the Partitioned Inverse](https://www.deep-ml.com/math-problems/409) | medium | 2026-11-29 | [solution](math/0409-schur-complements-and-the-partitioned-inverse) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-06 | [solution](intuition/fair-share-fair-share) |
 
 ---
 

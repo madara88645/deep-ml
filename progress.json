@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:32:52.157Z",
+  "generated_at": "2026-12-12T17:56:55.764Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -188,7 +188,7 @@
       "url": "https://www.deep-ml.com/problems/803",
       "path": "problems/0803-mini-batch-gradient-descent-step-for-linear-regression",
       "first_solved_at": "2026-12-05T18:20:28.012Z",
-      "last_pushed_at": "2026-12-05T18:20:28.012Z",
+      "last_pushed_at": "2026-12-12T17:56:55.016Z",
       "language": "python",
       "lines": 18
     },
